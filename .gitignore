@@ -1,0 +1,19 @@
+# Raw source deliveries
+/ENA_2023.zip
+/DICCIONARIO DE DATOS  ENA_2023.pdf
+
+# Extracted and copied source data
+/inputs/original/
+/inputs/zip_contents/
+/inputs/extracted_modules/
+
+# Generated outputs
+/outputs/
+
+# Local inspection scratch space
+/tmp_inspect/
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
