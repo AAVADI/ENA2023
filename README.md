@@ -17,6 +17,36 @@ The raw source files must exist in the project root:
 
 Script `01_extract_ena_2023.py` also copies both files into `inputs/original/` so the project keeps an internal record of the raw inputs used.
 
+## Clone and reproduce locally
+
+Clone the public repository:
+
+```powershell
+git clone https://github.com/AAVADI/ENA2023.git
+cd ENA2023
+```
+
+Then place the raw source files in the project root:
+
+- `ENA_2023.zip`
+- `DICCIONARIO DE DATOS  ENA_2023.pdf`
+
+Run the full scripted pipeline:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/run_pipeline.ps1
+```
+
+Or run the steps manually:
+
+```powershell
+python scripts/01_extract_ena_2023.py
+python scripts/02_load_csvs_to_sqlite.py
+python scripts/03_build_summaries.py
+```
+
+Finally, open and run `notebooks/2_ena_2023_sqlite_explorer.ipynb` if you also want the crop-only LCI outputs in `outputs/`.
+
 ## Execution sequence from `ENA_2023.zip`
 
 The extraction and processing flow is:
